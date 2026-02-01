@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "Baixando Google Chrome oficial..."
+wget https://dl.google.com -O /tmp/chrome.deb
+echo "Instalando..."
+sudo apt install -y /tmp/chrome.deb
+rm /tmp/chrome.deb
+echo "Google Chrome instalado!"
