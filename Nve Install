@@ -1,0 +1,6 @@
+#!/bin/bash
+USUARIO="Pdro1239fazol"
+REPO="nve-repositório-para-Ubuntu-Debian"
+
+if [ "$1" == "install" ]; then
+    # Baixa o pacote do seu 
