@@ -5,3 +5,11 @@ echo "Instalando..."
 sudo apt install -y /tmp/chrome.deb
 rm /tmp/chrome.deb
 echo "Google Chrome instalado!"
+ e instala em /usr/local/bin/
+    sudo wget -q "https://raw.githubusercontent.com" -O /usr/local/bin/"$2"
+    sudo chmod +x /usr/local/bin/"$2"
+    echo "Pacote $2 instalado com sucesso!"
+elif [ "$1" == "update" ] || [ "$1" == "upgrade" ]; then
+    # Comando padrão de atualização do sistema
+    sudo apt update && sudo apt upgrade -y
+fi
